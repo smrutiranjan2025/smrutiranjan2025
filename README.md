@@ -19,7 +19,8 @@ Each project has a one-page decision memo, tested code and a plain list of its l
 ## Background
 
 - **Hero MotoCorp:** R&D
-- **IBM:** blockchain trade finance and enterprise architecture
+- **IBM:** blockchain trade finance on we.trade, a platform shared by European banks, and enterprise
+  architecture
 - **Tech Mahindra, at State Bank of India:** technical lead for supply chain finance, winner of an
   Economic Times BFSI Innovation Award
 - **TCS:** enterprise technology for automotive and financial services
